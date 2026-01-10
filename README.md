@@ -1,1 +1,1 @@
-Heavily inspired by the Doom Ray Casting project. 
+Heavily inspired by the ray casting technique.
